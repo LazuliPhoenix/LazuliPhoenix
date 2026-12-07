@@ -1,4 +1,4 @@
--  Helo friend, I’m Diana (Phoenix)
+-  Helo friend, I’m Diana (Fenix)
 -  I am a fiction writer turned Full Stack Web Development
--  On this journey I have learned a lot and widenned my knowledge of HTML, CSS, JavaScript, React to name a few
+-  On this journey I have learned a lot and widened my knowledge of HTML, CSS, JavaScript, React to name a few
 -  I'm looking forward to seeing what the future holds and to keep on my life goal of continuous learning and improvement
